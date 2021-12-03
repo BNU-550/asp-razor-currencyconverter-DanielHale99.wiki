@@ -40,6 +40,8 @@ Screenshot your code and working UI where appropriate
 https://github.com/BNU-550/asp-mvc-movies-DanielHale99
 
 [INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+![Image 1]()
+![Image 2]()
 
 
 ## Task 3 Razor Pages Contoso (10 marks)
