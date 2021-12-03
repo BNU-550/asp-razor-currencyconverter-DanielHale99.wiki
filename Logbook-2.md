@@ -102,4 +102,4 @@ Model first is by far the most complicated of the three as the programmer needs 
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
-[INSERT ANSWER HERE]
+We are using code first. This is because we do not have a database on hand when starting off, therefore we have to use C# to create all of the different classes that we are going to use for the program, we then use the code within those classes to create the scaffolding using the framework which then gives us our database for the program.
