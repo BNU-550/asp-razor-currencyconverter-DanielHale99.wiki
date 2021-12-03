@@ -19,6 +19,8 @@ their enrolled course details on the one page/view
 
 Explain what over posting is and how to protect against it.
 
+Over posting otherwise known as mass assignment is an attack on websites that is used to set values and the websites server that the developer did not choose to add. Ways you can prevent over posting are things such as using two different models, using [Editable] or [BindNever] on the model, using BindAttribute on the action method and using a base class.
+
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
 Complete all the steps outlined on the ASP.NET Contoso tutorial third step here: (you can choose MVC or Razor Pages)
