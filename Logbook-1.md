@@ -12,7 +12,7 @@ is entered.
      
 
 ![Image 1](https://github.com/BNU-550/asp-razor-currencyconverter-DanielHale99/blob/main/LogbookImages/Picture1.png)
-![Image 2]()
+![Image 2](https://github.com/BNU-550/asp-razor-currencyconverter-DanielHale99/blob/main/LogbookImages/Picture2.png)
 
 
 ## Task 2 (4 marks)
