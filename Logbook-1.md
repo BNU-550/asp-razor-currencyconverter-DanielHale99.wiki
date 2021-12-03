@@ -26,7 +26,7 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 Explain the difference between client-side code and server-side code.
 
-[INSERT ANSWER HERE]
+Client-side code is executed using the user’s web browser and server-side code is executed using a server. Programming languages for client-side code include CSS, JavaScript, VBScript, HTML and Ajax making it best for creating interactive web pages. Whereas server-side code uses programming languages such as PHP, C++, Java and JSP, Python and Ruby on Rails making it more suited towards querying databases and structuring web applications.
 
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
