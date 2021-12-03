@@ -8,7 +8,18 @@
 5. What is a pull request
 6. What is an Issue
 
-[INSERT ANSWER HERE]
+Git is a piece of software that is used by programmers all over the world as it allows them to upload source code for programs which git can then track and show any changes made to the source code for that program. This therefore becomes a reliable and easy way for programmers to collaborate with one another.
+
+Commit refers to programmer saving changes in the development stage of the program and displaying them on their local repository. Push refers to when those saved changes are finalised and then sent to the programmer’s remote repository. Pull refers to when a programmer will take something from a remote repository and store it in their local repository.
+
+Cloning is when a programmer will essentially copy and paste a remote repository into their own local repository, this can save time as they then don’t have to write out a full repository from scratch.
+
+Branches work the exact same as tree branches. They allow the programmer to have different lines within their repository whilst they’re developing the program and they all converge within the same repository.
+
+A pull request is the same as a pull but the other way around, this means that instead of taking something from a remote repository and putting it into your local repository, you’re actually asking someone else to pull something from your repository. This is good for any team projects.
+
+An issue is a type of tracking tool that is integrated into the repository. It is used to keep an eye for more important tasks that need completing. This allows the programmer to be more organised and plan things out better.
+
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
