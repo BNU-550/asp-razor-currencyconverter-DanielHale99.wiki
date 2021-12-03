@@ -31,7 +31,7 @@ Client-side code is executed using the user’s web browser and server-side code
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
 
-[INSERT ANSWER HERE]
+Databases are very useful when it comes to creating and storing different kinds of data. This therefore makes them extremely important for web applications when it comes to things such as ecommerce websites, memberships and even hospital records as it means the data can be collected, stored and accessed by users on the web application should they need to use it.
 
 ## Question 5 (4 marks)
 Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)
