@@ -41,7 +41,7 @@ https://github.com/BNU-550/asp-mvc-movies-DanielHale99
 
 [INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
 ![Image 1](https://github.com/BNU-550/asp-razor-currencyconverter-DanielHale99/blob/main/LogbookImages/Picture3.png)
-![Image 2]()
+![Image 2](https://github.com/BNU-550/asp-razor-currencyconverter-DanielHale99/blob/main/LogbookImages/Picture4.png)
 
 
 ## Task 3 Razor Pages Contoso (10 marks)
