@@ -91,7 +91,12 @@ Research the following concepts and explain in your own words what they are and 
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
-[INSERT ANSWER HERE]
+Code first means that the developer will write up the code and will then use that code to generate the models and the database for the program. This is definitely the more preferred option as all it requires is your understanding of programming languages. 
+
+Database first refers to setting up a program by using a database to create the coding and the models that the program then needs in order to run. This is extremely helpful if all the programmer has to start off with is a database.
+
+Model first is by far the most complicated of the three as the programmer needs to have some understanding of XSD and EDMX in order to create the program. This is because by creating the model first they then need to create a visual diagram using the design tools that are available after which they can then use the framework to generate the code and database.
+
 
 ## Question 7 (2 mark): 
 
