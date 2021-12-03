@@ -23,17 +23,17 @@ An issue is a type of tracking tool that is integrated into the repository. It i
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
-[INSERT ANSWER HERE]
+Code magnification is the process of decreasing the size of the code’s file whilst keeping the functionality of that code the exact same. This is obviously a good thing as a smaller file size requires less time to load and doesn’t take as much data to be transferred. 
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
 
-[INSERT ANSWER HERE]
+Bootstrap is an open-source software that is designed to make web development a lot easier than it usually would be. This is because it removes the need for web developers to waste time on tedious basic functions and can instead focus and spend more time on the more challenging parts of their website.
 
 ## Question 4 (2 mark) – User Sign Up and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
-[INSERT ANSWER HERE]
+Visual Studio already has a building process in place for developing a registration system and would there for be a complete waste of time for a developer to create one from scratch when they could focus that time on other aspects of the code.
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
@@ -43,7 +43,7 @@ Explain why it would not be advantageous to build your own user registration and
 }
 ```
 
-[INSERT ANSWER HERE]
+The question mark represents that the parameter is a nullable data type which means that the value of the ID can be null.
 
 ## Question 6 (8 marks) – demonstrate your understanding of MVC
 
